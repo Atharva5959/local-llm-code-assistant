@@ -1,0 +1,30 @@
+# Python virtual environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Generated files
+generated/
+*.ino
+*.hex
+*.elf
+*.bin
+
+# Model files
+*.gguf
+*.safetensors
+models/
+
+# Python cache
+.pytest_cache/
+.mypy_cache/
+
+# OS files
+.DS_Store
+Thumbs.db
